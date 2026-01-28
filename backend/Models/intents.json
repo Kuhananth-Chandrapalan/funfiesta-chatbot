@@ -1,0 +1,51 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Is anyone there?", "Hi", "Hello", "is anyone available", "can I talk to someone", "Hey"],
+      "responses": ["Hello! Ready for some tailored entertainment suggestions?", "Hi there! How can I brighten your day today?", "Hey! What are you in the mood for today?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you later", "Good Bye", "Nice chatting to you, bye", "Till next time"],
+      "responses": ["See you!", "Have a nice day", "Bye! Come back again soon for more fun.", "See you later, enjoy your entertainment!", "Have a great time! Come back anytime for more suggestions."]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "That's helpful", "Awesome, thanks", "Thanks for helping me", "I appreciate your assistance", "You've been very helpful"],
+      "responses": ["You're welcome! Would you like more suggestions or help with something else?", "It was my pleasure helping you. Any other entertainment needs today?", "Glad to assist! What else can I do for you?"]
+    },
+    {
+      "tag": "unknown",
+      "patterns": ["suggest me a best doctor "],
+      "responses": ["I'm not sure I follow. Could you give me a bit more detail?", "Please clarify your request so I can assist you better.", "I'm here to help, but I need a little more information."]
+    },
+    {
+      "tag": "options",
+      "patterns": ["How you could help me?", "What can you do?", "What help do you offer?", "How can you be helpful?", "What support is offered?", "Tell me your capabilities", "What services do you offer?"],
+      "responses": ["I can recommend music, movies, books, and even tell jokes! Tell me your mood or preference, and I'll find something great for you."]
+    },
+    {
+      "tag": "artist_songs",
+      "patterns": ["Play songs by *", "What are some good tracks by *?", "Can you suggest songs from *?"],
+      "responses": ["Sure, here are some popular tracks by *! (List top songs of the artist)"]
+    },
+    {
+      "tag": "mood_music",
+      "patterns": ["I'm feeling sad", "I'm in a party mood", "Suggest songs for a chill vibe", "Bored"],
+      "responses": ["Feeling sad? Here are some comforting tracks to help you cope. (naan adicha thanga mata song from vettaikaran movie)", "Ready to party? Let's get the mood right with these upbeat tracks! (railin oligal from blue star movie)", "Looking to chill? These laid-back tunes should do the trick. (ilaiyarajah songs - Kadhal oviyam)"]
+    },
+    {
+      "tag": "mood_books",
+      "patterns": ["I need a book for relaxation", "Suggest a book for learning something new", "What should I read when feeling adventurous?"],
+      "responses": ["Looking to relax? 'The Alchemist' by Paulo Coelho is a great read.", "Interested in learning? 'Sapiens: A Brief History of Humankind' by Yuval Noah Harari is highly informative.", "Feeling adventurous? 'Into the Wild' by Jon Krakauer might be the perfect book for you."]
+    },
+    {
+      "tag": "jokes",
+      "patterns": ["Tell me a joke", "I need to laugh", "Make me laugh", "Have any good jokes?"],
+      "responses": ["Why don't skeletons fight each other? They don't have the guts.", "What do you call fake spaghetti? An impasta!", "Why did the scarecrow win an award? Because he was outstanding in his field!"]
+    }
+
+
+  ]
+}
